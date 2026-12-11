@@ -21,7 +21,7 @@ class ViewApp(BaseComponent):
                                                                 </div>""")
         
     def th_condition(self):
-        return dict(published=True)
+        return dict(condition='$published IS TRUE')
     
     def th_order(self):
         return 'date:DESC'
